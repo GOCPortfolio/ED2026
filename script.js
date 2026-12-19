@@ -11,8 +11,8 @@ const CONFIG = {
     bride: { given: 'Ene-Emi',    surname: 'Owukori Jack', hero: 'Ene-Emi',    parents: '' },
     groom: { given: 'Daboikiabo', surname: 'Joshua Jack',  hero: 'Daboikiabo', parents: '' },
     short: 'Ene-Emi & Daboikiabo',
-    sealA: 'D', sealB: 'E',
-    hashtag: '#DE2026',
+    sealA: 'E', sealB: 'D',
+    hashtag: '#ED2026',
     tagline: 'Together With Their Families'
   },
 
@@ -53,7 +53,7 @@ const CONFIG = {
       venue: 'Lesukaa Event Center',
       address: 'Offli Road, Port Harcourt, Rivers State',
       mapQuery: 'Lesukaa Event Center, Offli Road, Port Harcourt, Rivers State',
-      mapsUrl: ''
+      mapsUrl: 'https://maps.app.goo.gl/uwnvbFae9wKZzLKy8'
     }
   ],
 
